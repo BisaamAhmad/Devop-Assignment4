@@ -1,0 +1,236 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Docker Practice | NGINX Web Server</title>
+
+    <meta name="description"
+        content="A website hosted using NGINX inside an Ubuntu Docker container.">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #0f172a;
+            color: #ffffff;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        header {
+            padding: 24px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #263449;
+        }
+
+        .logo {
+            font-size: 23px;
+            font-weight: bold;
+            color: #38bdf8;
+        }
+
+        nav a {
+            color: #cbd5e1;
+            text-decoration: none;
+            margin-left: 22px;
+            font-size: 14px;
+        }
+
+        main {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 850px;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 9px 17px;
+            border-radius: 30px;
+            background: #123d37;
+            color: #4ade80;
+            margin-bottom: 25px;
+            font-size: 13px;
+        }
+
+        h1 {
+            font-size: clamp(36px, 6vw, 65px);
+            margin-bottom: 22px;
+            line-height: 1.15;
+        }
+
+        h1 span {
+            color: #38bdf8;
+        }
+
+        .description {
+            color: #a8b5c7;
+            font-size: 17px;
+            line-height: 1.8;
+            margin-bottom: 35px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            margin-bottom: 35px;
+        }
+
+        .card {
+            background: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 12px;
+            padding: 23px 12px;
+        }
+
+        .card h3 {
+            color: #38bdf8;
+            margin-bottom: 10px;
+            font-size: 17px;
+        }
+
+        .card p {
+            color: #cbd5e1;
+            font-size: 13px;
+            line-height: 1.6;
+        }
+
+        .success {
+            color: #4ade80;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .info {
+            color: #94a3b8;
+            font-size: 13px;
+            line-height: 1.7;
+        }
+
+        footer {
+            text-align: center;
+            padding: 23px;
+            border-top: 1px solid #263449;
+            color: #94a3b8;
+            font-size: 13px;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 0 8px;
+            }
+
+            .cards {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">Docker Practice</div>
+
+        <nav>
+            <a href="/">Home</a>
+            <a href="#technology">Technology</a>
+            <a href="#status">Status</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <div class="container">
+
+            <div class="badge">
+                Docker Container Successfully Running
+            </div>
+
+            <h1>
+                Welcome to <span>NGINX</span>
+            </h1>
+
+            <p class="description">
+                This website is hosted by an NGINX web server
+                running inside a Docker container built using
+                the Ubuntu latest base image.
+            </p>
+
+            <div class="cards" id="technology">
+
+                <div class="card">
+                    <h3>Docker</h3>
+                    <p>
+                        Containerization platform used to
+                        build and run the application.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>Ubuntu</h3>
+                    <p>
+                        Linux-based operating system
+                        used as the Docker base image.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>NGINX</h3>
+                    <p>
+                        Web server configured to serve
+                        this HTML website.
+                    </p>
+                </div>
+
+            </div>
+
+            <div id="status">
+                <p class="success">
+                    ✓ NGINX Server is Running Successfully
+                </p>
+
+                <p class="info">
+                    Assignment No. 4 – Docker Practice<br>
+                    Infrastructure: Ubuntu Docker Container<br>
+                    Web Server: NGINX
+                </p>
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer>
+        Docker Practice Assignment | NGINX Web Server
+        <br>
+        Created for Cloud Computing / DevOps Practice
+    </footer>
+
+</body>
+
+</html>
